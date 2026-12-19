@@ -1,0 +1,182 @@
+/* Весь сайт: тёмный фон и светлый текст */
+.example {
+  background-color: #e7e3e3;
+  color: rgb(152, 155, 5);
+  font-size: 100px;
+}
+
+.games {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 30px;
+}
+
+.games div {
+font-size: 10px;
+
+}
+
+
+
+
+.games div img {
+  width: 250px;
+  height: 250px;
+
+}
+
+body {
+  background-color: #100101;
+  color: #0a2be7;
+}
+.box {
+  width: 150px;
+  height: 150px;
+  background-color: #2563eb;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;              /* Чтобы текст не выделялся при нажатии */
+  transition: transform 0.2s ease; /* Плавность увеличения */
+}
+
+/* Срабатывает в момент нажатия */
+.box:active {
+  transform: scale(1.25);          /* Увеличивается на 25% */
+}
+.godzilla {
+  position: fixed;        /* Фиксируем относительно экрана */
+  bottom: 0;              /* Прижимаем к нижнему краю */
+  right: 30px;            /* Отступ справа */
+  width: 220px;           /* Размер картинки */
+  z-index: 999;           /* Поверх остальных элементов */
+  pointer-events: none;   /* Чтобы картинка не мешала кликать по сайту */
+
+  /* Прячем за нижний край по умолчанию */
+  transform: translateY(100%);
+
+  /* Запускаем цикл длиной 5 секунд бесконечно */
+  animation: godzilla-peek 5s ease-in-out infinite;
+}
+
+@keyframes godzilla-peek {
+  0%, 60% {
+    transform: translateY(100%); /* Первые 3 секунды (60% от 5с) — спрятана */
+  }
+  75%, 85% {
+    transform: translateY(0);    /* Выглянула и стоит на экране */
+  }
+  100% {
+    transform: translateY(100%); /* Снова прячется к 5-й секунде */
+  }
+}
+.cats-row {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;   /* Выравниваем по лапкам снизу */
+  gap: 30px;
+  padding-top: 60px;       /* Место сверху для прыжков */
+}
+
+.cat {
+  width: 140px;
+  transform-origin: bottom center; /* Опора на лапки, чтобы приседали естественно */
+  animation: cat-dance 0.8s ease-in-out infinite;
+}
+
+/* Сбиваем ритм, чтобы котики танцевали вразнобой */
+.cat:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.cat:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+/* Сам танец: приседание -> прыжок влево -> приседание -> прыжок вправо */
+@keyframes cat-dance {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg) scale(1.05, 0.92); /* Присел перед прыжком */
+  }
+  25% {
+    transform: translateY(-25px) rotate(-8deg) scale(0.95, 1.05); /* Прыжок влево */
+  }
+  50% {
+    transform: translateY(0) rotate(0deg) scale(1.05, 0.92); /* Снова присел */
+  }
+  75% {
+    transform: translateY(-25px) rotate(8deg) scale(0.95, 1.05); /* Прыжок вправо */
+  }
+}
+.cards-row {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  padding: 40px;
+}
+
+/* Сама карточка */
+.card {
+  width: 220px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  cursor: pointer;
+
+  /* Плавность увеличения */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+
+}
+
+.card h3, .card p {
+  padding: 0 16px;
+}
+
+/* Увеличение при наведении курсора */
+.card:hover {
+  transform: scale(1.1); /* Становится больше на 10% */
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+ .lll {
+  color: #6d6c6c;
+  font-size: 50px;
+
+}
+
+.everi {
+  color: #8e8f8e;
+  font-size: 50px;
+}
+.lili {
+  color: #efefef;
+  font-size: 50px;}
+  .rrf {
+    color: #e11919;
+    font-size: 50px;
+  }
+  .vv {
+    color: #0808dc;
+    font-size: 50px}
+    .tti {
+      color: #e4d9d9;
+      font-size: 50px;
+    }
+    .uuw {
+      color: #e11919;
+      font-size: 50px;
+    }
+    .www {
+      color: #ce7810;
+      font-size: 50px;
+    }
